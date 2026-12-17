@@ -1,4 +1,6 @@
 # fossabot-team-test-react-vite
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fcmboling-vulnerabilities-research%2Ffossabot-team-test-react-vite.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fcmboling-vulnerabilities-research%2Ffossabot-team-test-react-vite?ref=badge_shield)
+
 
 > **WARNING: INTENTIONALLY VULNERABLE.** This project pins npm packages with known
 > security advisories on purpose. It exists only to test FOSSA's fossabot
@@ -122,3 +124,7 @@ Full advisory list (GHSA, CVE, severity, ranges, fixes) is in
 | nanoid | 3.3.7 | runtime | high | 3.3.18 | `src/utils/ids.js` |
 | uuid | 9.0.0 | runtime | medium | 11.1.1 | `src/utils/ids.js` |
 | react-router | 7.5.0 | runtime | high | 7.18.5 | `src/routes/index.jsx`, components |
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fcmboling-vulnerabilities-research%2Ffossabot-team-test-react-vite.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fcmboling-vulnerabilities-research%2Ffossabot-team-test-react-vite?ref=badge_large)
